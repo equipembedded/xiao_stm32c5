@@ -1,4 +1,4 @@
-# STM32C5 Bare-Metal XSPI Flash Driver (Lesson 04)
+# STM32C5 Bare-Metal XSPI Flash Driver
 
 All code written by Equip Embedded in this repository is licensed under the MIT License.
 
