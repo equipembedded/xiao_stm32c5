@@ -1,0 +1,7 @@
+"./Src/device_drivers/encoder.o"
+"./Src/device_drivers/gpio.o"
+"./Src/device_drivers/xspi.o"
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32c5a3cgux.o"
