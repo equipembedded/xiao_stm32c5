@@ -8,7 +8,7 @@ STM32CubeIDE-generated files (startup code, linker scripts, HAL drivers) and any
 
 This lesson builds an **XSPI flash driver from scratch** for the STM32C5 — no HAL, no libraries, just registers.
 
-Building on the GPIO driver from Lesson 02, we configure the XSPI peripheral in indirect mode and drive a PY25Q128HA serial flash chip. You'll see how a command frame (instruction, optional address, optional data) is assembled in the control registers, how the peripheral signals transfer completion, and how a small set of helpers turns that into read, program, and erase operations.
+Building on the GPIO driver, we configure the XSPI peripheral in indirect mode and drive a PY25Q128HA serial flash chip. You'll see how a command frame (instruction, optional address, optional data) is assembled in the control registers, how the peripheral signals transfer completion, and how a small set of helpers turns that into read, program, and erase operations.
 
 The driver is written to be understood: comments explain *why* each register write happens, not just *what* it does.
 
@@ -56,10 +56,9 @@ The driver is written to be understood: comments explain *why* each register wri
 
 ## Board
 
-* STM32C562 (ARM Cortex-M33) on a custom breakout board
+* STM32C5 XIAO Board (ARM Cortex-M33)
 * STLINK-V3MINIE debugger
-* PY25Q128HA serial flash module
-* External power supply for the flash module
+* PY25Q128HA serial flash module (Included in the XIAO Board)
 
 ## Pin Assignments
 
